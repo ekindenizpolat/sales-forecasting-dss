@@ -1,0 +1,17 @@
+# Kaggle data (download separately)
+train.csv
+store.csv
+test.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
