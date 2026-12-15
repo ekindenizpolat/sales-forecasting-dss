@@ -1,0 +1,7 @@
+Category,Icon,Insight,Action,Priority
+Promotions,🏷️,Promotions increase daily sales by 87.2% on average across all stores. Currently 38.3% of days have active promotions.,Consider extending promotions to underperforming stores.,High
+Store Performance,🏆,Store #380 is the top performer with highest average daily sales. Type D stores outperform other types.,Study Store #380's strategy for replication.,Medium
+Weekly Pattern,📅,Monday shows 44136.4% higher sales vs Sunday. Most stores are closed on Sundays.,Optimize Mon/Fri staffing and stock levels.,Medium
+Performance,🤖,"The XGBoost model achieves 90.6% accuracy (MAE: 622, RMSE: 1,084). Performance is strongest for typical sales days.",Consider ensemble methods for peak/promo days.,Low
+Inventory,📦,"Inventory recommendations are computed for all 365 stores using ROP + Safety Stock (Z=1.65, Lead Time=7 days).","Review stores with Recommended Stock > 80,000 for potential overstock.",Medium
+Seasonal,🎉,School holidays increase sales by 16.5% compared to regular school days.,Pre-stock stores in holiday-heavy regions before school breaks.,High
